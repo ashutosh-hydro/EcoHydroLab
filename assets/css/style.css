@@ -219,7 +219,7 @@ p { margin-block: 0.6em; max-width: 68ch; }
 .person .pubs li .pub-year { color: var(--muted); font-family: var(--mono); font-size: .72rem; }
 .person .pubs .pubs-more { font-size: .78rem; }
 .person .pubs .pubs-more a { font-family: var(--mono); }
-.pi-grid { grid-template-columns: minmax(320px, 440px); justify-content: start; }
+.pi-grid { grid-template-columns: minmax(0, 440px); justify-content: center; }
 .team-group-title { margin: 2.5rem 0 1.5rem; }
 .team-subgroup-title { font-size: 1.1rem; color: var(--river); margin: 2.5rem 0 1.2rem; padding-bottom: .4rem; border-bottom: 1px solid var(--line); font-family: var(--sans); font-weight: 600; letter-spacing: .01em; }
 .team-subgroup-title:first-of-type { margin-top: 1rem; }
