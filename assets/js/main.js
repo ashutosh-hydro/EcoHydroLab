@@ -163,7 +163,8 @@ async function renderTeam(mountId) {
       // Subsection label under the parent
       heading += `<h3 class="team-subgroup-title">${g.title}</h3>`;
     } else {
-      heading = `<h2 class="team-group-title">${g.title}</h2>`;
+      const piClass = g.title === 'Principal Investigator' ? ' pi-title' : '';
+      heading = `<h2 class="team-group-title${piClass}">${g.title}</h2>`;
       lastSection = null;
     }
     const isPI = g.title === 'Principal Investigator';
